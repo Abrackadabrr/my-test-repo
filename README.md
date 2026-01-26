@@ -5,7 +5,8 @@
 1. Do "another commit"
 2. Do "second another commit"
 3. add src/example.cpp file
-
+4. branching2: addition of MyClass.cpp
+5. new fucntionality added
 
 # Learning branches
 
