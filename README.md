@@ -1,3 +1,6 @@
 # Testing repo for learning git
 
 # Learning doing commits
+
+1. Do "another commit"
+2. Do "second another commit"
