@@ -4,3 +4,4 @@
 
 1. Do "another commit"
 2. Do "second another commit"
+3. add src/example.cpp file
