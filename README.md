@@ -12,3 +12,4 @@
 
 1. Add tests for testing branch (bugfix)
 2. Add new commit to branch master
+3. Add another commit from master
