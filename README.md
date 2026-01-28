@@ -11,5 +11,10 @@
 # Learning branches
 
 1. Add tests for testing branch (bugfix)
+<<<<<<< HEAD
 2. Add new commit to branch master
 3. Add another commit from master
+=======
+2. Add another branch
+
+>>>>>>> 755f8bf (rebase: commit)
