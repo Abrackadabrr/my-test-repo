@@ -18,3 +18,6 @@
 2. Add another branch
 
 >>>>>>> 755f8bf (rebase: commit)
+
+
+# Braches renaming
